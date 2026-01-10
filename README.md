@@ -73,7 +73,8 @@ npx sv create pokedex-svelte-5
 [Pagine da sviluppare](/docs/pagine.md)
 
 ## Social e Contatti
-- 🌳 [Link Tree Homemade](https://bacarotech.github.io/)
+Se hai dei consigli facci sapere!
+- 🌳 [Linkedin](https://www.linkedin.com/company/bacarotech)
 - 📷 [Instagram](https://www.instagram.com/bacarotechofficial/)
 - 🎵 [TikTok](https://www.tiktok.com/@bacarotech)
 - 🎥 [Youtube](https://www.youtube.com/@Bacarotech)
